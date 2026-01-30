@@ -172,7 +172,7 @@ const config = {
       "value": "prisma-client-js"
     },
     "output": {
-      "value": "D:\\IF\\my-t3-app\\generated\\prisma",
+      "value": "/Users/efrizalnf/WebProject/t3-playground/generated/prisma",
       "fromEnvVar": null
     },
     "config": {
@@ -181,12 +181,12 @@ const config = {
     "binaryTargets": [
       {
         "fromEnvVar": null,
-        "value": "windows",
+        "value": "darwin",
         "native": true
       }
     ],
     "previewFeatures": [],
-    "sourceFilePath": "D:\\IF\\my-t3-app\\prisma\\schema.prisma",
+    "sourceFilePath": "/Users/efrizalnf/WebProject/t3-playground/prisma/schema.prisma",
     "isCustomOutput": true
   },
   "relativeEnvPaths": {
